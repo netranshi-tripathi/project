@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+paddleocr
+pypdf2
+python-multipart
+Pillow
+transformers
+torch
+pdf2image
+sentencepiece
+requests
